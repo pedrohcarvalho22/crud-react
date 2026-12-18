@@ -77,7 +77,7 @@ crud-react/
 
 Os dados cadastrados são armazenados somente em memória, utilizando o estado do React. Portanto, ao atualizar ou fechar a página, a lista é reiniciada.
 
-Link de acesso no netlify: 
+Link de acesso no netlify: https://crud-react1.netlify.app/
 
 ---
 
