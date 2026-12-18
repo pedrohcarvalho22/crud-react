@@ -1,0 +1,146 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f1f5f9;
+  padding: 20px;
+}
+
+.crud-box {
+  width: 100%;
+  max-width: 550px;
+  background-color: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  text-align: center;
+  color: #1e293b;
+  margin-bottom: 10px;
+  margin-top: 5px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #64748b;
+  margin-bottom: 30px;
+}
+
+.formulario {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  padding: 11px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 15px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #2563eb;
+}
+
+button {
+  border: none;
+  border-radius: 6px;
+  padding: 10px 13px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.btn-adicionar {
+  background-color: #2563eb;
+  color: white;
+}
+
+.btn-adicionar:hover {
+  background-color: #1d4ed8;
+}
+
+.quantidade {
+  margin: 22px 0 12px;
+  color: #475569;
+  font-size: 14px;
+}
+
+.lista {
+  list-style: none;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  margin-bottom: 8px;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  color: #334155;
+}
+
+.item span {
+  overflow-wrap: anywhere;
+}
+
+.acoes {
+  display: flex;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.btn-editar {
+  background-color: #e0e7ff;
+  color: #3730a3;
+}
+
+.btn-editar:hover {
+  background-color: #c7d2fe;
+}
+
+.btn-remover {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+
+.btn-remover:hover {
+  background-color: #fecaca;
+}
+
+.mensagem-vazia {
+  text-align: center;
+  color: #94a3b8;
+  padding: 15px 0;
+  font-size: 14px;
+}
+
+@media (max-width: 450px) {
+  .crud-box {
+    padding: 20px;
+  }
+
+  .formulario {
+    flex-direction: column;
+  }
+
+  .item {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
